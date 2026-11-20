@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "newpy"
+dynamic = ["version"]
+description = "Interactive CLI to scaffold a new Python project: virtual environment, tests, git and GitHub repo in one command."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Ghiles Djennad" }]
+
+[project.scripts]
+newpy = "newpy:main"
+
+[tool.setuptools]
+py-modules = ["newpy"]
+
+[tool.setuptools.dynamic]
+version = { attr = "newpy.__version__" }

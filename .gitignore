@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Packaging (created by pip/pipx install)
+*.egg-info/
+build/
+dist/
+
+# Tests
+.pytest_cache/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
